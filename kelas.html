@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal & Struktur Kelas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('https://i.ibb.co/hZ1DZdF/space-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      text-align: center;
+    }
+
+    h1, h2 {
+      margin-top: 40px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    }
+
+    table {
+      margin: 30px auto;
+      border-collapse: collapse;
+      width: 80%;
+      background-color: rgba(0, 0, 50, 0.6);
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 15px;
+      border-bottom: 1px solid rgba(255,255,255,0.3);
+      font-size: 1.2rem;
+    }
+
+    th {
+      background: rgba(0, 0, 80, 0.8);
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+
+    tr:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+    /* Struktur Kelas */
+    .struktur {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      width: 90%;
+      margin: 30px auto 60px;
+    }
+
+    .card {
+      background: rgba(0,0,80,0.6);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      background: rgba(255,255,255,0.15);
+      transform: scale(1.05);
+    }
+
+    .card h3 {
+      margin-bottom: 5px;
+      font-size: 1.2rem;
+      color: #ffdf6c;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌌 Jadwal Pelajaran 🌌</h1>
+  <table>
+    <tr>
+      <th>Hari</th>
+      <th>Mata Pelajaran</th>
+    </tr>
+    <tr>
+      <td>Senin</td>
+      <td>IPS, PPKn, Informatika</td>
+    </tr>
+    <tr>
+      <td>Selasa</td>
+      <td>B. Indonesia, IPA, Seni Musik</td>
+    </tr>
+    <tr>
+      <td>Rabu</td>
+      <td>Matematika, PJOK, BK, B. Inggris</td>
+    </tr>
+    <tr>
+      <td>Kamis</td>
+      <td>Matematika, IPS, B. Inggris, B. Indonesia</td>
+    </tr>
+    <tr>
+      <td>Jumat</td>
+      <td>IPA, PAI</td>
+    </tr>
+  </table>
+
+  <h2>🚀 Struktur Organisasi Kelas 🚀</h2>
+  <div class="struktur">
+    <div class="card">
+      <h3>Wali Kelas</h3>
+      <p>Nama Wali Kelas</p>
+    </div>
+    <div class="card">
+      <h3>Ketua Kelas</h3>
+      <p>Nama Ketua Kelas</p>
+    </div>
+    <div class="card">
+      <h3>Wakil Ketua</h3>
+      <p>Nama Wakil Ketua</p>
+    </div>
+    <div class="card">
+      <h3>Sekretaris 1</h3>
+      <p>Nama Sekretaris 1</p>
+    </div>
+    <div class="card">
+      <h3>Sekretaris 2</h3>
+      <p>Nama Sekretaris 2</p>
+    </div>
+    <div class="card">
+      <h3>Bendahara 1</h3>
+      <p>Nama Bendahara 1</p>
+    </div>
+    <div class="card">
+      <h3>Bendahara 2</h3>
+      <p>Nama Bendahara 2</p>
+    </div>
+    <div class="card">
+      <h3>Anggota</h3>
+      <p>Seluruh Siswa Kelas</p>
+    </div>
+  </div>
+
+</body>
+</html>
